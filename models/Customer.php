@@ -23,4 +23,14 @@ class Customer {
   public function getAll(){
     return $this->conn->query("SELECT * FROM customers");
   }
+//   public function getById($id){
+//     $sql = "SELECT * FROM customers WHERE id = '$id'";
+//     return $this->conn->query($sql);
+// }
+public function getById($id){
+    return $this->conn->query("SELECT * FROM customers WHERE id='$id'");
 }
+
+
+}
+   

@@ -1,9 +1,13 @@
+<?php
+?>
+
 <div class="container-fluid">
   <div class="row min-vh-100">
 
     <!-- Sidebar -->
     <nav class="col-md-3 col-lg-2 d-md-block bg-primary text-white p-4">
-      <h4 class="text-center">SHUBHANGI REALTORS.</h4>
+<!-- <img src="assets/css/design.png" alt="Design Image" width="180" height="100"> -->
+<h5 class="text-center">CRM SOFTWARE </h5>
       <hr class="text-light">
 
       <ul class="nav flex-column">
@@ -36,10 +40,33 @@
     <main class="col-md-9 col-lg-10 p-0">
 
       <!-- Top Navbar -->
-      <div class="d-flex align-items-center justify-content-between bg-primary text-white p-4">
-        <h6 class="mb-0">SHUBHANGI REALTORS.</h6>
-        <i class="fa-solid fa-user fs-5"></i>
-      </div>
+   <!-- Top Navbar -->
+<div class="d-flex align-items-center justify-content-between bg-primary text-white p-4">
+  
+  <!-- Title & Subtitle stacked vertically -->
+  <div class="d-flex flex-column">
+    <h3 class="mb-0">SHUBHANGI REALTORS.</h3>
+    <h6 class="mb-0">Smart Property Management CRM</h6>
+  </div>
+
+  <!-- User info on the right -->
+<div class="d-flex align-items-center">
+  <div class="d-flex flex-column">
+    <i class="fa-solid fa-user fs-5 me-2"></i>
+    <span class="ml-1">
+      <?= isset($_SESSION['user']['email']) 
+            ? explode('@', $_SESSION['user']['email'])[0] 
+            : 'Guest'; ?>
+    </span>
+  </div>
+</div>
+
+
+</div>
+
+
+
+
 
       <!-- Page Content Start -->
       <div class="p-3">

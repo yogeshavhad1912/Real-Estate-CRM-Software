@@ -26,9 +26,12 @@
   <td><?= $row['status'] ?></td>
 
   <td class="text-center">
-    <a href="index.php?page=customers&action=view&id=<?= $row['id'] ?>" class="me-2">
+    <!-- <a href="index.php?page=customers&action=view&id=<?= $row['id'] ?>" class="me-2">
       👁
-    </a>
+    </a> -->
+<a href="index.php?page=customers&action=history&id=<?= $row['id'] ?>" class="me-2">
+  📜
+</a>
 
     <a href="index.php?page=customers&action=edit&id=<?= $row['id'] ?>" class="me-2">
       ✏
@@ -43,3 +46,4 @@
 <?php } ?>
 </tbody>
 </table>
+    
